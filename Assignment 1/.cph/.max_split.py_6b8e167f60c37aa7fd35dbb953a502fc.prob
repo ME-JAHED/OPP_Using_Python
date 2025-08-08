@@ -1,0 +1,1 @@
+{"name":"Local: max_split","url":"f:\\Programing\\Python\\Assignment 1\\max_split.py","tests":[{"id":1696083099733,"input":"LLRRLLLRRR","output":"2\nLLRR\nLLLRRR"},{"id":1696083105977,"input":"LLLRRR","output":"1\nLLLRRR"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Programing\\Python\\Assignment 1\\max_split.py","group":"local","local":true}
